@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
-    "password": "",
+    "username": "OUR_BOT_VAI",
+    "password": "12345678",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "brother-opSmp.aternos.me",
+    "port": 59607,
     "version": "1.20.1",
     "try-creative": false
   },
